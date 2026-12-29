@@ -449,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [1291-sequential-digits](https://github.com/srinivasreddy2108/Leetcode/tree/master/1291-sequential-digits) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/srinivasreddy2108/Leetcode/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/srinivasreddy2108/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3713-longest-balanced-substring-i](https://github.com/srinivasreddy2108/Leetcode/tree/master/3713-longest-balanced-substring-i) |
