@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2404-most-frequent-even-element](https://github.com/srinivasreddy2108/Leetcode/tree/master/2404-most-frequent-even-element) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/srinivasreddy2108/Leetcode/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/srinivasreddy2108/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
+| [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/srinivasreddy2108/Leetcode/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/srinivasreddy2108/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/srinivasreddy2108/Leetcode/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/srinivasreddy2108/Leetcode/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2399-check-distances-between-same-letters](https://github.com/srinivasreddy2108/Leetcode/tree/master/2399-check-distances-between-same-letters) |
 | [2409-count-days-spent-together](https://github.com/srinivasreddy2108/Leetcode/tree/master/2409-count-days-spent-together) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/srinivasreddy2108/Leetcode/tree/master/2423-remove-letter-to-equalize-frequency) |
+| [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/srinivasreddy2108/Leetcode/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/srinivasreddy2108/Leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/srinivasreddy2108/Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/srinivasreddy2108/Leetcode/tree/master/3083-existence-of-a-substring-in-a-string-and-its-reverse) |
