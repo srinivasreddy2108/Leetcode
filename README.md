@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/srinivasreddy2108/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/srinivasreddy2108/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/srinivasreddy2108/Leetcode/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
+| [3769-sort-integers-by-binary-reflection](https://github.com/srinivasreddy2108/Leetcode/tree/master/3769-sort-integers-by-binary-reflection) |
 | [3861-minimum-capacity-box](https://github.com/srinivasreddy2108/Leetcode/tree/master/3861-minimum-capacity-box) |
 | [3866-first-unique-even-element](https://github.com/srinivasreddy2108/Leetcode/tree/master/3866-first-unique-even-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/srinivasreddy2108/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -495,6 +496,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/srinivasreddy2108/Leetcode/tree/master/2966-divide-array-into-arrays-with-max-difference) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/srinivasreddy2108/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/srinivasreddy2108/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3769-sort-integers-by-binary-reflection](https://github.com/srinivasreddy2108/Leetcode/tree/master/3769-sort-integers-by-binary-reflection) |
 | [3913-sort-vowels-by-frequency](https://github.com/srinivasreddy2108/Leetcode/tree/master/3913-sort-vowels-by-frequency) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/srinivasreddy2108/Leetcode/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/srinivasreddy2108/Leetcode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
