@@ -4,26 +4,25 @@ public:
         int m=list1.size();
         int n=list2.size();
         int mini=INT_MAX;
-        int storex=-1;
-        vector<int>store;
+        unordered_map<string,int>mpp;
         for(int i=0;i<m;i++){
-            for(int j=0;j<n;j++){
-                if(list1[i]==list2[j]){
-                    if(i+j<mini){
-                        mini=i+j;
-                        store.clear();
-                        store.push_back(i);
-                    }
-                    else if(i+j==mini){
-                        store.push_back(i);
-                    }
-                }
+            mpp[list1[i]]=i+1;
+        }
+        vector<int>v;
+        for(int i=0;i<n;i++){
+            if(mpp.find(list2[i])!=mpp.end()&&mpp[list2[i]]+i-1<mini){
+                mini=mpp[list2[i]]+i-1;
+                v.clear();
+                v.push_back(i);
+            }
+            else if(mpp.find(list2[i])!=mpp.end()&&mpp[list2[i]]+i-1==mini){
+                v.push_back(i);
             }
         }
-        vector<string>v;
-        for(int i=0;i<store.size();i++){
-            v.push_back(list1[store[i]]);
+        vector<string>ans;
+        for(int i=0;i<v.size();i++){
+            ans.push_back(list2[v[i]]);
         }
-        return v;
+        return ans;
     }
 };
